@@ -13,9 +13,14 @@ right now that's **[leek](https://github.com/lucasmasen/leek)**, an ai that answ
 - **[nightwatch](https://github.com/lucasmasen/ExecuTorch)** night monitoring for memory care that runs on one laptop with the internet unplugged.
 - **[delegate-to-human](https://github.com/lucasmasen/delegate-to-human)** an mcp tool for when the agent should just ask a person.
 
-#### also
+#### games you can play right now
 
-**[fog city cab](https://lucasmasen.github.io/fog-city-cab/)**, a 3d taxi game on the real san francisco street map. a coding agent builds it every hour from a plan file i write, which is why my commit graph looks like that. the plan is in the repo.
+[![marine snow: a giant larvacean in the dark, lit by the sub's lamps](https://raw.githubusercontent.com/lucasmasen/marine-snow/main/og.jpg)](https://lucasmasen.github.io/marine-snow/)
+
+- **[marine snow](https://lucasmasen.github.io/marine-snow/)** take a research sub down monterey canyon and photograph what lives there. real noaa seabed, real species, real depths. [code](https://github.com/lucasmasen/marine-snow)
+- **[fog city cab](https://lucasmasen.github.io/fog-city-cab/)** a 3d taxi game on the real san francisco street map. a coding agent builds it every hour from a plan file i write, which is why my commit graph looks like that. [code and plan](https://github.com/lucasmasen/fog-city-cab)
+
+both run in the browser, nothing to install.
 
 #### how i work
 
